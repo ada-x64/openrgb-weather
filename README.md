@@ -9,3 +9,5 @@ To enable:
 3. Copy the systemd unit to `~/.config/systemd/user/`
 4. Point the systemd unit to your env file, or use the variables directly
 5. Enable it: `systemctl --user enable --now openrgb-weather.service`
+
+This repo was created in accordance with [the cubething ai policy.](https://cubething.dev/ai)
