@@ -1,0 +1,13 @@
+[Unit]
+Description=OpenRGB Weather Service
+After=network.target
+
+[Service]
+Type=simple
+# Set this, e.g. at /home/user/.config/openrgb-weather.env
+# EnvironmentFile=/path/to/env/file
+ExecStart=uv run openrgb-weather
+
+
+[Install]
+WantedBy=default.target
